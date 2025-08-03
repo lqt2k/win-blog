@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinBlog.API", "src\WinBlog.API\WinBlog.API.csproj", "{3E0229F0-D585-4B06-B469-7F7F66FD9B2D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinBlog.Data", "src\WinBlog.Data\WinBlog.Data.csproj", "{B2646758-7812-41FD-94F7-E86EFFC32321}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E0229F0-D585-4B06-B469-7F7F66FD9B2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E0229F0-D585-4B06-B469-7F7F66FD9B2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E0229F0-D585-4B06-B469-7F7F66FD9B2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E0229F0-D585-4B06-B469-7F7F66FD9B2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2646758-7812-41FD-94F7-E86EFFC32321}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2646758-7812-41FD-94F7-E86EFFC32321}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2646758-7812-41FD-94F7-E86EFFC32321}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2646758-7812-41FD-94F7-E86EFFC32321}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BB2E4F57-35EF-4BC0-B33A-2BBD1F427EDA}
+	EndGlobalSection
+EndGlobal
